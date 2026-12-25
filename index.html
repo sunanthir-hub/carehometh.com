@@ -3,97 +3,92 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Care Home Service &amp; Agent | ซ่อมบ้าน ต่อเติม ดูแลบ้าน สวน และห้องพัก — carehometh.com</title>
-  <meta name="description" content="carehometh.com นายหน้ารับบริการซ่อมบ้าน ต่อเติม ดูแลบ้าน ทำความสะอาดบ้าน ดูแลสวน และห้องพัก โซนศรีราชา (Si Racha) และพื้นที่ใกล้เคียง โทร 087-030-1199">
+  <title>Care Home Service &amp; Agent | บริการซ่อมแซม รีโนเวท ดูแลบ้านและห้องเช่า ศรีราชา</title>
+  <meta name="description" content="Care Home Service & Agent (carehometh.com) บริการซ่อมแซมบ้าน รีโนเวท ทำความสะอาด จัดสวน และบริการห้องเช่าในพื้นที่ศรีราชา โทร 087-030-1199 หรือ LINE @750xeovl">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #f5f8f6;
+      --bg: #f6f9f7;
       --surface: #ffffff;
-      --surface-alt: #ebf2ee;
+      --surface-alt: #edf4f0;
       --border: #d7e3dc;
-      --ink: #14241b;
-      --muted: #4f6357;
-      --brand: #14532d;
-      --brand-dark: #0c381e;
-      --brand-soft: #e6f4ec;
+      --ink: #16221c;
+      --muted: #4b5d53;
+      --brand: #1b4332;
+      --brand-mid: #2d6a4f;
       --brand-ink: #ffffff;
       --accent: #d97706;
       --accent-hover: #b45309;
-      --accent-ink: #ffffff;
-      --success: #15803d;
-      --success-bg: #dcfce7;
-      --warn-bg: #fef3c7;
-      --warn-ink: #92400e;
-      --radius: 12px;
-      --radius-sm: 8px;
-      --shadow: 0 2px 8px rgba(20, 83, 45, 0.06), 0 1px 2px rgba(20, 83, 45, 0.04);
-      --shadow-lg: 0 10px 28px rgba(20, 83, 45, 0.11);
-      --space-1: 4px;
-      --space-2: 8px;
-      --space-3: 12px;
-      --space-4: 16px;
-      --space-6: 24px;
-      --space-8: 32px;
-      --space-12: 48px;
-      --font: "Noto Sans Thai", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --phone-red: #dc2626;
+      --phone-red-hover: #b91c1c;
+      --line-green: #06c755;
+      --line-green-hover: #05a847;
+      --radius: 14px;
+      --shadow: 0 2px 10px rgba(22, 34, 28, 0.07);
+      --shadow-lg: 0 10px 28px rgba(22, 34, 28, 0.1);
+      --font: "Noto Sans Thai", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     }
 
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       margin: 0;
       font-family: var(--font);
+      font-size: 18px;
+      line-height: 1.65;
       color: var(--ink);
       background: var(--bg);
-      line-height: 1.6;
       -webkit-font-smoothing: antialiased;
     }
 
-    a { color: inherit; text-decoration: none; }
-    img, svg { max-width: 100%; display: block; }
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
 
     .container {
       max-width: 1160px;
       margin: 0 auto;
-      padding: 0 var(--space-4);
+      padding: 0 20px;
     }
 
-    @media (min-width: 768px) {
-      .container { padding: 0 var(--space-6); }
-    }
-
-    /* Header / Nav */
+    /* Header */
     .site-header {
       position: sticky;
       top: 0;
-      z-index: 40;
+      z-index: 100;
       background: rgba(255, 255, 255, 0.96);
       backdrop-filter: blur(8px);
       border-bottom: 1px solid var(--border);
     }
 
-    .nav-inner {
+    .header-inner {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: var(--space-4);
-      min-height: 68px;
+      gap: 16px;
+      min-height: 76px;
+      padding: 10px 0;
     }
 
     .brand {
       display: flex;
       align-items: center;
-      gap: var(--space-3);
-      font-weight: 700;
-      color: var(--brand);
+      gap: 12px;
+      flex-shrink: 0;
     }
 
-    .brand-mark {
-      width: 38px;
-      height: 38px;
+    .brand-icon {
+      width: 44px;
+      height: 44px;
       border-radius: 10px;
       background: var(--brand);
       color: var(--brand-ink);
@@ -105,234 +100,233 @@
     .brand-text {
       display: flex;
       flex-direction: column;
-      line-height: 1.2;
+      line-height: 1.25;
     }
 
-    .brand-name { font-size: 16px; }
-    .brand-domain { font-size: 12px; font-weight: 500; color: var(--muted); }
+    .brand-name {
+      font-weight: 800;
+      font-size: 18px;
+      color: var(--brand);
+    }
+
+    .brand-domain {
+      font-size: 14px;
+      color: var(--muted);
+      font-weight: 500;
+    }
 
     .nav-links {
       display: none;
       align-items: center;
-      gap: var(--space-6);
-      font-size: 15px;
-      font-weight: 500;
-      color: var(--muted);
+      gap: 24px;
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--ink);
     }
 
-    .nav-links a:hover { color: var(--brand); }
+    .nav-links a:hover {
+      color: var(--brand-mid);
+    }
 
-    .nav-actions {
-      display: none;
+    .header-actions {
+      display: flex;
       align-items: center;
-      gap: var(--space-3);
+      gap: 10px;
     }
 
     .menu-toggle {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      padding: 8px 10px;
-      cursor: pointer;
-      color: var(--ink);
       display: inline-flex;
       align-items: center;
       justify-content: center;
+      width: 44px;
+      height: 44px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface);
+      color: var(--ink);
+      cursor: pointer;
     }
 
-    .mobile-menu {
+    .mobile-nav {
       display: none;
       flex-direction: column;
-      gap: var(--space-3);
-      padding: var(--space-4) 0 var(--space-6);
+      gap: 8px;
+      padding: 12px 0 18px;
       border-top: 1px solid var(--border);
     }
 
-    .mobile-menu.open { display: flex; }
-    .mobile-menu a {
-      padding: 8px 0;
-      font-weight: 500;
-      color: var(--ink);
+    .mobile-nav.open {
+      display: flex;
     }
 
-    @media (min-width: 900px) {
-      .nav-links { display: flex; }
-      .nav-actions { display: flex; }
-      .menu-toggle { display: none; }
-      .mobile-menu.open { display: none; }
+    .mobile-nav a {
+      padding: 10px 12px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 17px;
+    }
+
+    .mobile-nav a:hover {
+      background: var(--surface-alt);
     }
 
     /* Buttons */
     .btn {
-      font: inherit;
-      font-weight: 600;
-      font-size: 15px;
-      padding: 11px 20px;
-      border-radius: var(--radius-sm);
-      border: 1px solid transparent;
-      cursor: pointer;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: var(--space-2);
-      transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+      gap: 10px;
+      font: inherit;
+      font-weight: 700;
+      font-size: 17px;
+      min-height: 50px;
+      padding: 12px 22px;
+      border-radius: 10px;
+      border: 2px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.18s ease, transform 0.12s ease, border-color 0.18s ease;
+      text-align: center;
     }
 
-    .btn:active { transform: translateY(1px); }
-    .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .btn:active {
+      transform: translateY(1px);
+    }
 
-    .btn-primary {
+    .btn:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .btn-accent {
       background: var(--accent);
-      color: var(--accent-ink);
+      color: #ffffff;
     }
-    .btn-primary:hover { background: var(--accent-hover); }
 
-    .btn-brand {
-      background: var(--brand);
-      color: var(--brand-ink);
+    .btn-accent:hover {
+      background: var(--accent-hover);
     }
-    .btn-brand:hover { background: var(--brand-dark); }
 
-    .btn-secondary {
+    .btn-phone {
+      background: var(--phone-red);
+      color: #ffffff;
+      font-size: 20px;
+      min-height: 58px;
+      padding: 14px 26px;
+    }
+
+    .btn-phone:hover {
+      background: var(--phone-red-hover);
+    }
+
+    .btn-line {
+      background: var(--line-green);
+      color: #ffffff;
+      min-height: 54px;
+    }
+
+    .btn-line:hover {
+      background: var(--line-green-hover);
+    }
+
+    .btn-outline {
       background: var(--surface);
-      color: var(--ink);
-      border-color: var(--border);
+      color: var(--brand);
+      border-color: var(--brand);
     }
-    .btn-secondary:hover {
+
+    .btn-outline:hover {
       background: var(--surface-alt);
-      border-color: #cbd5e1;
     }
 
     /* Hero */
     .hero {
-      background: linear-gradient(135deg, #14532d 0%, #0c381e 100%);
+      background: linear-gradient(135deg, #153628 0%, #1b4332 55%, #245842 100%);
       color: #ffffff;
-      padding: var(--space-12) 0;
+      padding: 48px 0 56px;
     }
 
     .hero-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: var(--space-8);
+      gap: 32px;
       align-items: center;
-    }
-
-    @media (min-width: 900px) {
-      .hero { padding: 64px 0; }
-      .hero-grid { grid-template-columns: 1.25fr 0.95fr; gap: 48px; }
     }
 
     .hero-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: var(--space-2);
+      display: inline-block;
       background: rgba(255, 255, 255, 0.14);
-      border: 1px solid rgba(255, 255, 255, 0.22);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      color: #e6f4ec;
+      font-size: 15px;
+      font-weight: 600;
       padding: 6px 14px;
       border-radius: 999px;
-      font-size: 13px;
-      font-weight: 500;
-      margin-bottom: var(--space-4);
+      margin-bottom: 16px;
     }
 
     .hero h1 {
-      margin: 0 0 var(--space-4);
-      font-size: clamp(28px, 4vw, 40px);
+      margin: 0 0 16px;
+      font-size: clamp(28px, 4.2vw, 44px);
       line-height: 1.25;
-      font-weight: 700;
+      font-weight: 800;
     }
 
     .hero-sub {
-      margin: 0 0 var(--space-6);
-      font-size: 17px;
-      color: rgba(255, 255, 255, 0.88);
-      max-width: 580px;
+      margin: 0 0 24px;
+      font-size: 19px;
+      color: #dcebe3;
+      max-width: 600px;
     }
 
-    .hero-cta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: var(--space-3);
-    }
-
-    .hero-card {
+    .hero-contact-card {
       background: var(--surface);
       color: var(--ink);
       border-radius: var(--radius);
-      padding: var(--space-6);
+      padding: 24px;
       box-shadow: var(--shadow-lg);
+      border: 1px solid var(--border);
     }
 
-    .hero-card h2 {
-      margin: 0 0 var(--space-2);
-      font-size: 19px;
+    .hero-contact-title {
+      margin: 0 0 14px;
+      font-size: 20px;
+      font-weight: 800;
       color: var(--brand);
     }
 
-    .hero-card p {
-      margin: 0 0 var(--space-4);
-      font-size: 14px;
-      color: var(--muted);
-    }
-
-    .quick-list {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-      display: grid;
-      gap: var(--space-3);
-    }
-
-    .quick-list li {
+    .phone-highlight {
       display: flex;
-      align-items: flex-start;
-      gap: var(--space-3);
-      font-size: 14px;
-    }
-
-    .check-dot {
-      width: 22px;
-      height: 22px;
-      border-radius: 50%;
-      background: var(--brand-soft);
-      color: var(--brand);
-      display: grid;
-      place-items: center;
-      flex-shrink: 0;
-      margin-top: 2px;
-    }
-
-    /* Red Phone Highlight & LINE Action */
-    .phone-callout {
-      margin: var(--space-4) 0;
-      padding: var(--space-4);
-      border-radius: var(--radius-sm);
+      flex-direction: column;
+      gap: 6px;
+      width: 100%;
       background: #fef2f2;
-      border: 2px solid #fca5a5;
+      border: 2px solid #fecaca;
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 16px;
       text-align: center;
+      font: inherit;
+      cursor: pointer;
+      transition: background-color 0.18s ease, border-color 0.18s ease;
     }
 
-    .phone-callout-label {
-      font-size: 13px;
-      font-weight: 600;
+    .phone-highlight:hover {
+      background: #fee2e2;
+      border-color: #fca5a5;
+    }
+
+    .phone-label {
+      font-size: 15px;
+      font-weight: 700;
       color: #991b1b;
-      margin-bottom: 4px;
     }
 
-    .phone-number-big {
-      font-size: clamp(24px, 3.2vw, 30px);
-      font-weight: 700;
-      color: #dc2626;
-      letter-spacing: 0.03em;
-      line-height: 1.2;
-      display: block;
-    }
-
-    .phone-inline-big {
-      font-size: 22px;
-      font-weight: 700;
-      color: #dc2626;
-      letter-spacing: 0.02em;
+    .phone-number {
+      font-size: clamp(30px, 5vw, 40px);
+      font-weight: 800;
+      color: var(--phone-red);
+      letter-spacing: 0.5px;
+      line-height: 1.15;
     }
 
     .line-box {
@@ -340,35 +334,56 @@
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: var(--space-3);
-      margin-top: var(--space-3);
-      padding: var(--space-3) var(--space-4);
-      border-radius: var(--radius-sm);
+      gap: 12px;
       background: #f0fdf4;
       border: 1px solid #bbf7d0;
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 16px;
     }
 
-    .line-btn {
-      background: #06c755;
-      color: #ffffff;
-      font: inherit;
-      font-size: 14px;
-      font-weight: 600;
-      padding: 8px 14px;
-      border-radius: var(--radius-sm);
-      border: none;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      transition: background-color 0.15s ease;
+    .line-info {
+      display: flex;
+      flex-direction: column;
     }
-    .line-btn:hover { background: #05a847; }
-    .line-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+    .line-label {
+      font-size: 14px;
+      color: #166534;
+      font-weight: 600;
+    }
+
+    .line-id {
+      font-size: 22px;
+      font-weight: 800;
+      color: #14532d;
+    }
+
+    .btn-copy-line {
+      background: var(--line-green);
+      color: #ffffff;
+      border: none;
+      border-radius: 8px;
+      padding: 10px 18px;
+      font: inherit;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      min-height: 44px;
+      transition: background-color 0.18s ease;
+    }
+
+    .btn-copy-line:hover {
+      background: var(--line-green-hover);
+    }
+
+    .btn-copy-line.copied {
+      background: var(--brand);
+    }
 
     /* Sections */
     .section {
-      padding: var(--space-12) 0;
+      padding: 56px 0;
     }
 
     .section-alt {
@@ -378,777 +393,530 @@
     }
 
     .section-header {
-      max-width: 660px;
-      margin-bottom: var(--space-8);
+      margin-bottom: 32px;
     }
 
-    .section-eyebrow {
-      display: inline-block;
-      font-size: 13px;
-      font-weight: 600;
+    .section-header h2 {
+      margin: 0 0 8px;
+      font-size: clamp(24px, 3.2vw, 32px);
+      font-weight: 800;
       color: var(--brand);
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      margin-bottom: var(--space-2);
     }
 
-    .section-title {
-      margin: 0 0 var(--space-2);
-      font-size: clamp(22px, 3vw, 28px);
-      line-height: 1.3;
-    }
-
-    .section-desc {
+    .section-header p {
       margin: 0;
       color: var(--muted);
-      font-size: 15px;
-    }
-
-    /* Services Grid */
-    .services-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: var(--space-6);
-    }
-
-    .service-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: var(--space-6);
-      box-shadow: var(--shadow);
-      display: flex;
-      flex-direction: column;
-      gap: var(--space-3);
-      transition: border-color 0.15s ease, box-shadow 0.15s ease;
-    }
-
-    .service-card:hover {
-      border-color: #9ec4ae;
-      box-shadow: var(--shadow-lg);
-    }
-
-    .service-icon {
-      width: 44px;
-      height: 44px;
-      border-radius: 10px;
-      background: var(--brand-soft);
-      color: var(--brand);
-      display: grid;
-      place-items: center;
-    }
-
-    .service-card h3 {
-      margin: 0;
       font-size: 18px;
     }
 
-    .service-card p {
-      margin: 0;
-      font-size: 14px;
-      color: var(--muted);
-      flex: 1;
-    }
-
-    .service-action {
-      margin-top: var(--space-2);
-      font-size: 14px;
-      font-weight: 600;
-      color: var(--brand);
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: none;
-      border: none;
-      padding: 0;
-      cursor: pointer;
-      font-family: inherit;
-    }
-    .service-action:hover { color: var(--accent); }
-
-    /* Concept Slots */
-    .concept-grid {
+    /* Grid Cards */
+    .cards-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-      gap: var(--space-4);
-      margin-top: var(--space-6);
-    }
-
-    .concept-slot {
-      background: var(--surface);
-      border: 1px dashed #8cb89f;
-      border-radius: var(--radius);
-      padding: var(--space-4);
-      text-align: center;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: var(--space-2);
-    }
-
-    .concept-badge {
-      width: 48px;
-      height: 48px;
-      border-radius: 50%;
-      background: var(--brand);
-      color: var(--brand-ink);
-      display: grid;
-      place-items: center;
-    }
-
-    .concept-slot strong {
-      font-size: 15px;
-      color: var(--brand);
-    }
-
-    .concept-slot span {
-      font-size: 13px;
-      color: var(--muted);
-    }
-
-    /* Process */
-    .trust-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: var(--space-6);
-    }
-
-    .trust-item {
-      background: var(--bg);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: var(--space-6);
-    }
-
-    .trust-num {
-      display: inline-grid;
-      place-items: center;
-      width: 32px;
-      height: 32px;
-      border-radius: 8px;
-      background: var(--brand);
-      color: var(--brand-ink);
-      font-weight: 700;
-      font-size: 14px;
-      margin-bottom: var(--space-3);
-    }
-
-    .trust-item h3 {
-      margin: 0 0 var(--space-2);
-      font-size: 17px;
-    }
-
-    .trust-item p {
-      margin: 0;
-      font-size: 14px;
-      color: var(--muted);
-    }
-
-    /* Contact & Form */
-    .contact-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: var(--space-6);
-      align-items: start;
-    }
-
-    @media (min-width: 900px) {
-      .contact-grid { grid-template-columns: 1fr 1.15fr; gap: var(--space-8); }
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
     }
 
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
+      padding: 24px;
       box-shadow: var(--shadow);
-      padding: var(--space-6);
     }
 
-    .placeholder-tag {
-      display: inline-block;
-      font-size: 12px;
-      font-weight: 600;
-      background: var(--warn-bg);
-      color: var(--warn-ink);
-      padding: 2px 8px;
-      border-radius: 999px;
-      margin-left: 6px;
-      vertical-align: middle;
-    }
-
-    .info-list {
-      display: grid;
-      gap: var(--space-4);
-      margin-top: var(--space-4);
-    }
-
-    .info-row {
-      display: flex;
-      gap: var(--space-3);
-      align-items: flex-start;
-      padding-bottom: var(--space-3);
-      border-bottom: 1px solid var(--border);
-    }
-    .info-row:last-child { border-bottom: none; padding-bottom: 0; }
-
-    .info-label {
-      font-size: 13px;
-      color: var(--muted);
-      margin-bottom: 2px;
-    }
-
-    .info-value {
-      font-size: 15px;
-      font-weight: 600;
-    }
-
-    .map-placeholder {
-      margin-top: var(--space-4);
-      border: 1px dashed #9ec4ae;
+    .service-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
       background: var(--surface-alt);
-      border-radius: var(--radius-sm);
-      padding: var(--space-6);
-      text-align: center;
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    .form-grid {
+      color: var(--brand);
       display: grid;
-      gap: var(--space-4);
+      place-items: center;
+      margin-bottom: 14px;
+      font-size: 24px;
     }
 
-    .form-row {
+    .card h3 {
+      margin: 0 0 10px;
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    /* Why Us */
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .why-item {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+    }
+
+    .why-num {
+      display: inline-block;
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--brand);
+      background: #d8eadf;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .why-item h3 {
+      margin: 0 0 8px;
+      font-size: 19px;
+      font-weight: 700;
+    }
+
+    .why-item p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    /* Service Area */
+    .area-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: var(--shadow);
       display: grid;
       grid-template-columns: 1fr;
-      gap: var(--space-4);
+      gap: 24px;
+      align-items: center;
     }
 
-    @media (min-width: 600px) {
-      .form-row { grid-template-columns: 1fr 1fr; }
+    .area-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
     }
 
-    .field label {
-      display: block;
-      font-size: 14px;
-      font-weight: 600;
-      margin-bottom: 6px;
-    }
-
-    .field input,
-    .field select,
-    .field textarea {
-      width: 100%;
-      font: inherit;
-      font-size: 15px;
-      padding: 10px 12px;
+    .area-tag {
+      background: var(--surface-alt);
+      color: var(--brand);
       border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      background: var(--surface);
-      color: var(--ink);
+      font-weight: 700;
+      font-size: 16px;
+      padding: 8px 16px;
+      border-radius: 999px;
     }
 
-    .field input:focus,
-    .field select:focus,
-    .field textarea:focus {
-      outline: none;
-      border-color: var(--brand);
-      box-shadow: 0 0 0 3px rgba(20, 83, 45, 0.12);
+    .map-note-box {
+      background: var(--surface-alt);
+      border: 1px dashed var(--brand-mid);
+      border-radius: 12px;
+      padding: 20px;
     }
 
-    .field-error {
-      color: #b91c1c;
-      font-size: 13px;
-      margin-top: 4px;
-      display: none;
+    .map-note-box h3 {
+      margin: 0 0 8px;
+      font-size: 18px;
+      color: var(--brand);
     }
 
-    .field.has-error input,
-    .field.has-error select,
-    .field.has-error textarea {
-      border-color: #dc2626;
-    }
-    .field.has-error .field-error { display: block; }
-
-    .form-result {
-      display: none;
-      margin-top: var(--space-4);
-      padding: var(--space-4);
-      border-radius: var(--radius-sm);
-      background: var(--success-bg);
-      color: var(--success);
-      border: 1px solid #bbf7d0;
-    }
-    .form-result.visible { display: block; }
-    .form-result pre {
-      margin: var(--space-3) 0;
-      padding: var(--space-3);
-      background: #ffffff;
-      color: var(--ink);
-      border-radius: 6px;
-      border: 1px solid #bbf7d0;
-      font-family: inherit;
-      font-size: 14px;
-      white-space: pre-wrap;
+    .map-note-box p {
+      margin: 0;
+      font-size: 16px;
+      color: var(--muted);
     }
 
     /* FAQ */
     .faq-list {
-      display: grid;
-      gap: var(--space-3);
-      max-width: 820px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-width: 860px;
     }
 
     .faq-item {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
+      border-radius: 12px;
       overflow: hidden;
     }
 
     .faq-btn {
       width: 100%;
-      text-align: left;
-      background: none;
-      border: none;
-      padding: var(--space-4) var(--space-6);
-      font: inherit;
-      font-size: 16px;
-      font-weight: 600;
-      color: var(--ink);
-      cursor: pointer;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: var(--space-4);
+      gap: 16px;
+      padding: 18px 20px;
+      background: transparent;
+      border: none;
+      font: inherit;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--ink);
+      text-align: left;
+      cursor: pointer;
     }
-    .faq-btn:hover { background: var(--bg); }
-    .faq-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+
+    .faq-btn:hover {
+      background: var(--bg);
+    }
+
+    .faq-icon {
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--brand);
+      flex-shrink: 0;
+      transition: transform 0.2s ease;
+    }
+
+    .faq-item.open .faq-icon {
+      transform: rotate(45deg);
+    }
 
     .faq-panel {
       display: none;
-      padding: 0 var(--space-6) var(--space-4);
+      padding: 0 20px 18px;
       color: var(--muted);
-      font-size: 15px;
+      font-size: 17px;
+      border-top: 1px solid var(--border);
+      padding-top: 14px;
     }
-    .faq-item.open .faq-panel { display: block; }
-    .faq-item.open .faq-chevron { transform: rotate(180deg); }
-    .faq-chevron { transition: transform 0.15s ease; flex-shrink: 0; }
+
+    .faq-item.open .faq-panel {
+      display: block;
+    }
+
+    /* Bottom CTA */
+    .cta-band {
+      background: var(--brand);
+      color: #ffffff;
+      border-radius: var(--radius);
+      padding: 36px 24px;
+      text-align: center;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .cta-band h2 {
+      margin: 0 0 10px;
+      font-size: clamp(24px, 3.5vw, 34px);
+      font-weight: 800;
+    }
+
+    .cta-band p {
+      margin: 0 0 24px;
+      color: #dcebe3;
+      font-size: 18px;
+    }
+
+    .cta-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+    }
 
     /* Footer */
     .site-footer {
-      background: var(--brand-dark);
-      color: rgba(255, 255, 255, 0.85);
-      padding: var(--space-8) 0;
-      font-size: 14px;
+      background: #112a1f;
+      color: #cbdcd3;
+      padding: 28px 0;
+      font-size: 15px;
+      text-align: center;
     }
 
-    .footer-inner {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: var(--space-4);
+    .site-footer strong {
+      color: #ffffff;
     }
 
-    .footer-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: var(--space-4);
+    /* Responsive Breakpoints */
+    @media (min-width: 900px) {
+      .nav-links {
+        display: flex;
+      }
+      .menu-toggle,
+      .mobile-nav {
+        display: none !important;
+      }
+      .hero-grid {
+        grid-template-columns: 1.15fr 0.85fr;
+      }
+      .area-card {
+        grid-template-columns: 1.2fr 0.8fr;
+      }
     }
-    .footer-links a:hover { color: #ffffff; text-decoration: underline; }
+
+    @media (max-width: 520px) {
+      .header-actions .btn-accent {
+        padding: 10px 14px;
+        font-size: 15px;
+        min-height: 44px;
+      }
+      .brand-name {
+        font-size: 16px;
+      }
+    }
   </style>
 </head>
 <body>
-
   <header class="site-header">
     <div class="container">
-      <div class="nav-inner">
+      <div class="header-inner">
         <a href="#top" class="brand">
-          <span class="brand-mark" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <div class="brand-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M3 10.5L12 3l9 7.5"></path>
-              <path d="M5 9.5V21h14V9.5"></path>
-              <path d="M9 21v-6h6v6"></path>
+              <path d="M5 9.5V20h14V9.5"></path>
+              <path d="M9 20v-6h6v6"></path>
             </svg>
-          </span>
-          <span class="brand-text">
+          </div>
+          <div class="brand-text">
             <span class="brand-name">Care Home Service &amp; Agent</span>
             <span class="brand-domain">carehometh.com</span>
-          </span>
+          </div>
         </a>
 
         <nav class="nav-links" aria-label="เมนูหลัก">
           <a href="#services">บริการของเรา</a>
-          <a href="#why-local">ทำไมต้องเลือกเรา</a>
+          <a href="#why-us">ทำไมต้องเลือกเรา</a>
           <a href="#area">พื้นที่ให้บริการ</a>
           <a href="#faq">คำถามที่พบบ่อย</a>
         </nav>
 
-        <div class="nav-actions">
-          <a href="#contact" class="btn btn-primary">นัดสำรวจหน้างาน</a>
+        <div class="header-actions">
+          <a href="#contact" class="btn btn-accent">นัดสำรวจหน้างาน</a>
+          <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-label="เปิดเมนู">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
         </div>
-
-        <button class="menu-toggle" type="button" id="menuToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="เปิดเมนู">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-            <line x1="3" y1="6" x2="21" y2="6"></line>
-            <line x1="3" y1="12" x2="21" y2="12"></line>
-            <line x1="3" y1="18" x2="21" y2="18"></line>
-          </svg>
-        </button>
       </div>
 
-      <div class="mobile-menu" id="mobileMenu">
+      <nav class="mobile-nav" id="mobileNav" aria-label="เมนูมือถือ">
         <a href="#services">บริการของเรา</a>
-        <a href="#why-local">ทำไมต้องเลือกเรา</a>
+        <a href="#why-us">ทำไมต้องเลือกเรา</a>
         <a href="#area">พื้นที่ให้บริการ</a>
         <a href="#faq">คำถามที่พบบ่อย</a>
-        <a href="#contact" class="btn btn-primary">นัดสำรวจหน้างาน</a>
-      </div>
+      </nav>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
     <section class="hero">
       <div class="container">
         <div class="hero-grid">
           <div>
-            <div class="hero-badge">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0 z"></path>
-                <circle cx="12" cy="10" r="3"></circle>
-              </svg>
-              <span>ทีมงานโซนศรีราชา (Si Racha) • พร้อมเข้าสำรวจหน้างานด่วน</span>
-            </div>
-            <h1>บริการซ่อมบ้าน ต่อเติม ดูแลบ้าน สวน และห้องพัก ครบจบในที่เดียว</h1>
+            <span class="hero-badge">บริการดูแลบ้านครบวงจร • ศรีราชา และพื้นที่ใกล้เคียง</span>
+            <h1>ดูแล ซ่อมแซม รีโนเวท และบริหารบ้านเช่า ครบจบในที่เดียว</h1>
             <p class="hero-sub">
-              <strong>Care Home service &amp; Agent</strong> นายหน้าประสานงานช่างและทีมแม่บ้านมืออาชีพในพื้นที่
-              <strong>ศรีราชา (Si Racha) และใกล้เคียง</strong> — One-stop service for your property needs.
-              มีตัวตนจริง ตรวจสอบได้ นัดดูหน้างานรวดเร็ว
+              Care Home Service &amp; Agent พร้อมให้บริการงานซ่อมบ้าน ต่อเติม ทำความสะอาด จัดสวน และจัดหาห้องเช่าในพื้นที่ศรีราชา ติดต่อง่าย ประเมินหน้างานชัดเจน
             </p>
-            <div class="hero-cta">
-              <a href="#contact" class="btn btn-primary">ขอประเมินราคา / นัดดูหน้างาน</a>
-              <a href="#services" class="btn btn-secondary">ดูบริการทั้งหมด</a>
+            <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+              <button type="button" class="btn btn-phone" data-copy="087-030-1199">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+                <span>โทร 087-030-1199</span>
+              </button>
+              <a href="#services" class="btn btn-accent">ดูบริการทั้งหมด</a>
             </div>
           </div>
 
-          <aside class="hero-card" aria-label="จุดเด่นการดูแลในพื้นที่">
-            <h2>อุ่นใจกว่าเมื่อใช้ทีมงานใกล้บ้าน</h2>
-            <p>เราคัดกรองช่างและทีมบริการเฉพาะทาง พร้อมประสานงานดูแลตั้งแต่ต้นจนจบงาน</p>
-            <ul class="quick-list">
-              <li>
-                <span class="check-dot" aria-hidden="true">✓</span>
-                <span><strong>พื้นที่ให้บริการหลัก:</strong> ศรีราชา (Si Racha) และโซนใกล้เคียง</span>
-              </li>
-              <li>
-                <span class="check-dot" aria-hidden="true">✓</span>
-                <span><strong>ครบวงจรเรื่องอสังหาฯ และบ้าน:</strong> ซ่อม ต่อเติม ทำความสะอาด สวน ดูแลห้องพัก เช่า-ขาย</span>
-              </li>
-            </ul>
-
-            <div class="phone-callout">
-              <div class="phone-callout-label">โทรสอบถาม / นัดสำรวจหน้างานด่วน</div>
-              <span class="phone-number-big">087-030-1199</span>
-            </div>
+          <div class="hero-contact-card">
+            <h2 class="hero-contact-title">ช่องทางติดต่อด่วน (ศรีราชา)</h2>
+            <button type="button" class="phone-highlight" aria-label="คัดลอกเบอร์โทร 087-030-1199" data-copy="087-030-1199">
+              <span class="phone-label">กดเพื่อคัดลอกเบอร์โทร</span>
+              <span class="phone-number">087-030-1199</span>
+            </button>
 
             <div class="line-box">
-              <div>
-                <div style="font-size: 12px; color: var(--muted);">LINE OA: Care Home ser.&amp;Agent</div>
-                <strong style="font-size: 15px; color: #15803d;">@750xeovl</strong>
+              <div class="line-info">
+                <span class="line-label">LINE Official Account</span>
+                <span class="line-id">@750xeovl</span>
               </div>
-              <button type="button" class="line-btn" data-copy-line="@750xeovl">คัดลอก ID เพิ่มเพื่อน</button>
+              <button type="button" class="btn-copy-line" data-copy="@750xeovl">คัดลอก LINE ID</button>
             </div>
-          </aside>
+
+            <a href="#contact" class="btn btn-outline" style="width: 100%;">นัดหมายสำรวจหน้างาน</a>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Services Section -->
     <section id="services" class="section">
       <div class="container">
         <div class="section-header">
-          <span class="section-eyebrow">บริการของเรา</span>
-          <h2 class="section-title">ครอบคลุมทุกเรื่องบ้าน สวน และห้องพัก</h2>
-          <p class="section-desc">เลือกบริการที่ต้องการเพื่อส่งรายละเอียดให้นายหน้าประสานงานทีมช่างหรือแม่บ้านเข้าดูแลในพื้นที่ของคุณ</p>
+          <h2>บริการของเรา</h2>
+          <p>ครอบคลุมทุกเรื่องบ้านและที่พักอาศัยในพื้นที่ศรีราชา</p>
         </div>
 
-        <div class="services-grid">
-          <article class="service-card">
-            <div class="service-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
-              </svg>
-            </div>
-            <h3>1. ซ่อมบ้าน</h3>
-            <p>ประสานงานช่างซ่อมแซมงานระบบน้ำ ไฟ หลังคารั่ว ผนังร้าว ประตู หน้าต่าง และงานซ่อมบำรุงทั่วไปภายในบ้าน</p>
-            <button type="button" class="service-action" data-service="ซ่อมบ้าน">แจ้งซ่อมบ้าน →</button>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="service-icon" aria-hidden="true">🔧</div>
+            <h3>งานซ่อมแซมทั่วไป</h3>
+            <p>แก้ไขปัญหาน้ำรั่วซึม หลังคารั่ว งานประปา งานไฟฟ้า ทาสี และงานซ่อมบำรุงจุดต่างๆ ภายในบ้าน</p>
           </article>
 
-          <article class="service-card">
-            <div class="service-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="2" y="6" width="20" height="12" rx="2"></rect>
-                <path d="M6 12h.01M10 12h.01M14 12h.01M18 12h.01"></path>
-              </svg>
-            </div>
-            <h3>2. ต่อเติมบ้าน</h3>
-            <p>งานต่อเติมครัว โรงจอดรถ กันสาด ปูกระเบื้อง กั้นห้อง และปรับปรุงพื้นที่ใช้สอยให้เหมาะกับผู้อยู่อาศัย</p>
-            <button type="button" class="service-action" data-service="ต่อเติมบ้าน">ปรึกษางานต่อเติม →</button>
+          <article class="card">
+            <div class="service-icon" aria-hidden="true">🏠</div>
+            <h3>งานต่อเติมและรีโนเวท</h3>
+            <p>ปรับปรุงบ้านเก่าให้เหมือนใหม่ ต่อเติมครัว หลังคาโรงรถ ห้องน้ำ และงานปรับปรุงพื้นที่ใช้สอย</p>
           </article>
 
-          <article class="service-card">
-            <div class="service-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M3 10.5L12 3l9 7.5"></path>
-                <path d="M5 9.5V21h14V9.5"></path>
-              </svg>
-            </div>
-            <h3>3. ดูแลบ้าน</h3>
-            <p>บริการตรวจเช็กความเรียบร้อยของบ้านพักอาศัยหรือบ้านที่ไม่มีคนอยู่ประจำ ดูแลระบบพื้นฐานและรายงานผลสม่ำเสมอ</p>
-            <button type="button" class="service-action" data-service="ดูแลบ้าน">สอบถามบริการดูแลบ้าน →</button>
+          <article class="card">
+            <div class="service-icon" aria-hidden="true">✨</div>
+            <h3>บริการทำความสะอาด</h3>
+            <p>ทำความสะอาดบ้าน คอนโด และอาคาร ทั้งแบบ Big Cleaning ก่อนเข้าอยู่ หรือหลังงานซ่อมแซม</p>
           </article>
 
-          <article class="service-card">
-            <div class="service-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8l-6.2 4.5 2.4-7.4L2 9.4h7.6z"></path>
-              </svg>
-            </div>
-            <h3>4. ทำความสะอาดบ้าน</h3>
-            <p>จัดหาทีมแม่บ้านทำความสะอาดรายครั้งและทำความสะอาดใหญ่ (Big Cleaning) ทั้งบ้านใหม่ ก่อนเข้าอยู่ หรือหลังรีโนเวท</p>
-            <button type="button" class="service-action" data-service="ทำความสะอาดบ้าน">จองคิวทำความสะอาด →</button>
+          <article class="card">
+            <div class="service-icon" aria-hidden="true">🌿</div>
+            <h3>ดูแลสวนและตัดหญ้า</h3>
+            <p>ตัดหญ้า ตัดแต่งกิ่งไม้ เคลียร์พื้นที่รกร้าง และดูแลความเรียบร้อยบริเวณรอบตัวบ้าน</p>
           </article>
 
-          <article class="service-card">
-            <div class="service-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 22v-9"></path>
-                <path d="M12 13c-4 0-7-3-7-7 4 0 7 3 7 7z"></path>
-                <path d="M12 13c4 0 7-3 7-7-4 0-7 3-7 7z"></path>
-              </svg>
-            </div>
-            <h3>5. ดูแลสวน</h3>
-            <p>ตัดหญ้า ตัดแต่งกิ่งไม้ ดูแลสนามหญ้า และจัดความเรียบร้อยพื้นที่รอบบ้านให้สะอาดร่มรื่นอยู่เสมอ</p>
-            <button type="button" class="service-action" data-service="ดูแลสวน">นัดหมายดูแลสวน →</button>
+          <article class="card">
+            <div class="service-icon" aria-hidden="true">🔑</div>
+            <h3>ห้องเช่าและบริการ Agent</h3>
+            <p>บริการจัดหาห้องเช่า บ้านเช่า และช่วยดูแลบำรุงรักษาทรัพย์สินสำหรับเจ้าของบ้านในศรีราชา</p>
           </article>
-
-          <article class="service-card">
-            <div class="service-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="4" y="3" width="16" height="18" rx="2"></rect>
-                <path d="M9 7h1M14 7h1M9 11h1M14 11h1M9 15h6"></path>
-              </svg>
-            </div>
-            <h3>6. ดูแลห้องพัก / คอนโด</h3>
-            <p>ดูแลความสะอาด ซ่อมแซมเล็กน้อย ตรวจเช็กสภาพห้องพัก คอนโด หรือห้องเช่า รวมถึงบริการจัดหาห้องพักและดูแลการเช่า-ขาย</p>
-            <button type="button" class="service-action" data-service="ดูแลห้องพัก">สอบถามดูแลห้องพัก →</button>
-          </article>
-        </div>
-
-        <div class="concept-grid" aria-label="แนวคิดภาพทีมงาน Care Home">
-          <div class="concept-slot">
-            <div class="concept-badge" aria-hidden="true">1</div>
-            <strong>ล้างแอร์ &amp; งานระบบ</strong>
-            <span>ช่องภาพทีมงาน — รอใส่รูปถ่ายจริง</span>
-          </div>
-          <div class="concept-slot">
-            <div class="concept-badge" aria-hidden="true">2</div>
-            <strong>ซ่อมประปา &amp; สุขภัณฑ์</strong>
-            <span>ช่องภาพทีมงาน — รอใส่รูปถ่ายจริง</span>
-          </div>
-          <div class="concept-slot">
-            <div class="concept-badge" aria-hidden="true">3</div>
-            <strong>ต่อเติม &amp; โครงสร้าง</strong>
-            <span>ช่องภาพทีมงาน — รอใส่รูปถ่ายจริง</span>
-          </div>
-          <div class="concept-slot">
-            <div class="concept-badge" aria-hidden="true">4</div>
-            <strong>ดูแลบ้าน &amp; ห้องพัก</strong>
-            <span>ช่องภาพทีมงาน — รอใส่รูปถ่ายจริง</span>
-          </div>
         </div>
       </div>
     </section>
 
-    <!-- Local Trust / Process -->
-    <section id="why-local" class="section section-alt">
+    <section id="why-us" class="section section-alt">
       <div class="container">
         <div class="section-header">
-          <span class="section-eyebrow">ขั้นตอนการทำงาน</span>
-          <h2 class="section-title">ง่าย ชัดเจน และอุ่นใจสำหรับคนในพื้นที่</h2>
-          <p class="section-desc">เพราะออฟฟิศเราตั้งอยู่ในพื้นที่เดียวกัน จึงพร้อมประสานงานและเข้าดูหน้างานจริงได้รวดเร็ว</p>
+          <h2>ทำไมต้องเลือก Care Home Service &amp; Agent</h2>
+          <p>เน้นความชัดเจน คุยง่าย และดูแลงานในพื้นที่ศรีราชาโดยตรง</p>
         </div>
 
-        <div class="trust-grid">
-          <div class="trust-item">
-            <span class="trust-num">1</span>
-            <h3>แจ้งปัญหาหรือบริการที่ต้องการ</h3>
-            <p>ส่งรายละเอียด รูปถ่าย หรือพิกัดบ้าน/ห้องพักผ่านแบบฟอร์มหน้าเว็บหรือช่องทาง LINE</p>
+        <div class="why-grid">
+          <div class="why-item">
+            <span class="why-num">01</span>
+            <h3>บริการในพื้นที่ศรีราชา</h3>
+            <p>ทีมงานอยู่ในพื้นที่ เข้าสำรวจหน้างานและประสานงานได้สะดวก รวดเร็ว</p>
           </div>
-          <div class="trust-item">
-            <span class="trust-num">2</span>
-            <h3>นัดสำรวจหน้างานในพื้นที่</h3>
-            <p>ทีมงานในพื้นที่นัดเข้าดูหน้างานจริงอย่างรวดเร็ว เพื่อประเมินเนื้องานและงบประมาณอย่างชัดเจน</p>
+
+          <div class="why-item">
+            <span class="why-num">02</span>
+            <h3>ประเมินหน้างานชัดเจน</h3>
+            <p>แจ้งขอบเขตงานและค่าใช้จ่ายให้ทราบก่อนตัดสินใจเริ่มงานทุกครั้ง</p>
           </div>
-          <div class="trust-item">
-            <span class="trust-num">3</span>
-            <h3>ประสานทีมงานเข้าดำเนินการ</h3>
-            <p>ส่งทีมช่างหรือแม่บ้านที่ตรงกับประเภทงานเข้าปฏิบัติงาน พร้อมติดตามความเรียบร้อยจนส่งมอบ</p>
+
+          <div class="why-item">
+            <span class="why-num">03</span>
+            <h3>ครบทั้งงานซ่อมและดูแล</h3>
+            <p>ตั้งแต่งานซ่อมเล็กน้อย งานรีโนเวท ไปจนถึงทำความสะอาดและดูแลสวน</p>
+          </div>
+
+          <div class="why-item">
+            <span class="why-num">04</span>
+            <h3>ติดต่อสะดวกหลายช่องทาง</h3>
+            <p>โทรพูดคุยรายละเอียดได้ทันที หรือส่งรูปถ่ายปัญหาทาง LINE @750xeovl</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Area & Contact Form -->
     <section id="area" class="section">
       <div class="container">
-        <div class="contact-grid" id="contact">
-          <div class="card">
-            <span class="section-eyebrow">ที่ตั้งและพื้นที่ให้บริการ</span>
-            <h2 class="section-title" style="margin-bottom: 8px;">Care Home Service &amp; Agent</h2>
-            <p class="section-desc">มีออฟฟิศในพื้นที่ ติดต่อได้จริง ตามตัวง่าย พร้อมดูแลลูกค้าใกล้เคียง</p>
+        <div class="section-header">
+          <h2>พื้นที่ให้บริการ</h2>
+          <p>ให้บริการหลักในอำเภอศรีราชา จังหวัดชลบุรี และโซนใกล้เคียง</p>
+        </div>
 
-            <div class="info-list">
-              <div class="info-row">
-                <div>
-                  <div class="info-label">พื้นที่ให้บริการหลัก</div>
-                  <div class="info-value">ศรีราชา (Si Racha) และพื้นที่ใกล้เคียง</div>
-                </div>
-              </div>
-              <div class="info-row">
-                <div>
-                  <div class="info-label">ที่อยู่ออฟฟิศ <span class="placeholder-tag">ตัวอย่าง / รอใส่ข้อมูลจริง</span></div>
-                  <div class="info-value">[ระบุเลขที่ตั้ง ถนน ตำบล อำเภอศรีราชา จังหวัดชลบุรี]</div>
-                </div>
-              </div>
-              <div class="info-row">
-                <div style="width: 100%;">
-                  <div class="info-label">โทรศัพท์ / LINE OA</div>
-                  <div class="info-value" style="margin-bottom: 8px;">
-                    โทร: <span class="phone-inline-big">087-030-1199</span>
-                  </div>
-                  <div class="line-box" style="margin-top: 4px;">
-                    <div>
-                      <div style="font-size: 12px; color: var(--muted);">LINE OA: Care Home ser.&amp;Agent</div>
-                      <strong style="font-size: 15px; color: #15803d;">@750xeovl</strong>
-                    </div>
-                    <button type="button" class="line-btn" data-copy-line="@750xeovl">คัดลอก ID เพิ่มเพื่อน</button>
-                  </div>
-                </div>
-              </div>
-              <div class="info-row">
-                <div>
-                  <div class="info-label">เพจ Facebook</div>
-                  <div class="info-value">Care Home service &amp; Agent</div>
-                </div>
-              </div>
-            </div>
-
-            <div class="map-placeholder">
-              <strong>พิกัดออฟฟิศบน Google Maps (ศรีราชา)</strong><br>
-              กดปุ่มด้านล่างเพื่อเปิดดูเส้นทางมายังออฟฟิศ (สามารถเปลี่ยนเป็นแผนที่ฝัง <code>&lt;iframe&gt;</code> หรือชื่อหมุดธุรกิจใหม่ได้ภายหลัง)
-              <div style="margin-top: 12px;">
-                <a href="https://maps.app.goo.gl/3tiaTC5qjAZ74eaU8" target="_blank" rel="noopener" class="btn btn-brand">เปิดดูพิกัดบน Google Maps ↗</a>
-              </div>
+        <div class="area-card">
+          <div>
+            <h3 style="margin: 0 0 10px; font-size: 22px; color: var(--brand);">ครอบคลุมโซนศรีราชาและพื้นที่โดยรอบ</h3>
+            <p style="margin: 0; color: var(--muted);">
+              หากคุณมีบ้าน คอนโด หรือห้องเช่าในโซนด้านล่าง สามารถโทรสอบถามหรือส่งตำแหน่งที่ตั้ง (Location) ทาง LINE เพื่อนัดหมายเข้าดูหน้างานได้ครับ
+            </p>
+            <div class="area-tags">
+              <span class="area-tag">ตัวเมืองศรีราชา</span>
+              <span class="area-tag">บางพระ</span>
+              <span class="area-tag">อ่าวอุดม</span>
+              <span class="area-tag">แหลมฉบัง</span>
+              <span class="area-tag">หนองขาม</span>
+              <span class="area-tag">บ่อวิน</span>
             </div>
           </div>
 
-          <div class="card">
-            <span class="section-eyebrow">ติดต่อ / นัดสำรวจหน้างาน</span>
-            <h2 class="section-title" style="margin-bottom: 8px;">ส่งรายละเอียดงานของคุณ</h2>
-            <p class="section-desc" style="margin-bottom: 20px;">กรอกข้อมูลเพื่อสรุปรายละเอียดสำหรับส่งให้ทีมงานผ่าน LINE หรือโทรศัพท์</p>
-
-            <form id="inquiryForm" class="form-grid" novalidate>
-              <div class="form-row">
-                <div class="field" id="fieldName">
-                  <label for="customerName">ชื่อผู้ติดต่อ *</label>
-                  <input type="text" id="customerName" name="customerName" placeholder="เช่น คุณสมชาย" required>
-                  <div class="field-error">กรุณาระบุชื่อผู้ติดต่อ</div>
-                </div>
-                <div class="field" id="fieldPhone">
-                  <label for="customerPhone">เบอร์โทรศัพท์ *</label>
-                  <input type="tel" id="customerPhone" name="customerPhone" placeholder="เช่น 0812345678" required>
-                  <div class="field-error">กรุณาระบุเบอร์โทรศัพท์ติดต่อ</div>
-                </div>
-              </div>
-
-              <div class="form-row">
-                <div class="field" id="fieldService">
-                  <label for="serviceType">ประเภทบริการ *</label>
-                  <select id="serviceType" name="serviceType" required>
-                    <option value="">-- เลือกบริการ --</option>
-                    <option value="ซ่อมบ้าน">ซ่อมบ้าน</option>
-                    <option value="ต่อเติมบ้าน">ต่อเติมบ้าน</option>
-                    <option value="ดูแลบ้าน">ดูแลบ้าน</option>
-                    <option value="ทำความสะอาดบ้าน">ทำความสะอาดบ้าน</option>
-                    <option value="ดูแลสวน">ดูแลสวน</option>
-                    <option value="ดูแลห้องพัก">ดูแลห้องพัก / คอนโด</option>
-                  </select>
-                  <div class="field-error">กรุณาเลือกประเภทบริการ</div>
-                </div>
-                <div class="field" id="fieldArea">
-                  <label for="serviceArea">โซน / หมู่บ้าน / คอนโด *</label>
-                  <input type="text" id="serviceArea" name="serviceArea" placeholder="ระบุพื้นที่หน้างาน (ศรีราชา)" required>
-                  <div class="field-error">กรุณาระบุพื้นที่หน้างาน</div>
-                </div>
-              </div>
-
-              <div class="field" id="fieldDetails">
-                <label for="jobDetails">รายละเอียดงานเบื้องต้น</label>
-                <textarea id="jobDetails" name="jobDetails" rows="3" placeholder="เช่น ต้องการซ่อมหลังคารั่ว หรือทำความสะอาดบ้าน 2 ชั้น"></textarea>
-              </div>
-
-              <button type="submit" class="btn btn-brand">สร้างข้อความสรุปเพื่อติดต่อทีมงาน</button>
-            </form>
-
-            <div id="formResult" class="form-result" role="status" aria-live="polite">
-              <strong>เตรียมข้อความสำเร็จ!</strong> คัดลอกข้อความด้านล่างส่งเข้า LINE OA: <strong>@750xeovl</strong> หรือแจ้งทางโทรศัพท์ <strong>087-030-1199</strong> ได้เลย:
-              <pre id="summaryText"></pre>
-              <button type="button" id="copySummaryBtn" class="btn btn-secondary">คัดลอกข้อความ</button>
-            </div>
+          <div class="map-note-box">
+            <h3>📍 ตำแหน่งที่ตั้งบน Google Maps</h3>
+            <p>
+              ศูนย์บริการพื้นที่ศรีราชา ชลบุรี (สามารถส่งโลเคชั่นหน้างานผ่านทาง LINE OA <strong>@750xeovl</strong> เพื่อความสะดวกในการเดินทางเข้าสำรวจได้ทันที)
+            </p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- FAQ Section -->
     <section id="faq" class="section section-alt">
       <div class="container">
         <div class="section-header">
-          <span class="section-eyebrow">คำถามที่พบบ่อย</span>
-          <h2 class="section-title">ข้อสงสัยก่อนใช้บริการ</h2>
+          <h2>คำถามที่พบบ่อย</h2>
+          <p>ข้อมูลเบื้องต้นก่อนนัดหมายประเมินหน้างาน</p>
         </div>
 
         <div class="faq-list">
           <div class="faq-item">
             <button type="button" class="faq-btn" aria-expanded="false">
-              <span>รับงานในพื้นที่ไหนบ้าง?</span>
-              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              <span>สามารถส่งรูปถ่ายปัญหาเพื่อสอบถามราคาเบื้องต้นทาง LINE ได้ไหม?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
             </button>
             <div class="faq-panel">
-              เราเน้นให้บริการลูกค้าในพื้นที่ <strong>ศรีราชา (Si Racha) และโซนใกล้เคียง</strong> เป็นหลัก เพื่อให้ทีมงานเข้าดูหน้างานและประสานงานได้รวดเร็วที่สุด
+              ได้ครับ สามารถแอด LINE OA ที่ไอดี <strong>@750xeovl</strong> แล้วส่งรูปภาพหรือคลิปวิดีโอจุดที่ต้องการซ่อมแซม พร้อมแจ้งพิกัดคร่าวๆ เพื่อให้ทีมงานประเมินเบื้องต้นก่อนได้ครับ
             </div>
           </div>
 
           <div class="faq-item">
             <button type="button" class="faq-btn" aria-expanded="false">
-              <span>สามารถนัดดูหน้างานก่อนประเมินราคาได้ไหม?</span>
-              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              <span>รับงานซ่อมจุดเล็กๆ เช่น เปลี่ยนก๊อกน้ำ ซ่อมท่อ หรือตัดหญ้าอย่างเดียวไหม?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
             </button>
             <div class="faq-panel">
-              ได้ครับ สำหรับงานซ่อมแซม ต่อเติม หรือทำความสะอาดใหญ่ สามารถส่งรูปเบื้องต้นและนัดวันเวลาให้ทีมงานเข้าสำรวจหน้างานจริงก่อนตกลงราคาได้
+              รับครับ เราให้บริการตั้งแต่งานซ่อมบำรุงขนาดเล็ก งานทำความสะอาด ตัดหญ้า ไปจนถึงงานต่อเติมและรีโนเวทบ้านทั้งหลังในพื้นที่ศรีราชา
             </div>
           </div>
 
           <div class="faq-item">
             <button type="button" class="faq-btn" aria-expanded="false">
-              <span>Care Home Service &amp; Agent ดูแลงานประเภทใดบ้าง?</span>
-              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              <span>หากต้องการฝากดูแลบ้านเช่าหรือหาห้องเช่าในศรีราชา ติดต่ออย่างไร?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
             </button>
             <div class="faq-panel">
-              ครอบคลุม 6 บริการหลัก ได้แก่ ซ่อมบ้าน ต่อเติมบ้าน ดูแลบ้าน ทำความสะอาดบ้าน ดูแลสวน และดูแลห้องพัก/คอนโด (รวมถึงงานเช่า-ขายและจัดหาห้องพัก)
+              สามารถโทรเข้ามาพูดคุยรายละเอียดโดยตรงได้ที่เบอร์ <strong>087-030-1199</strong> หรือทัก LINE <strong>@750xeovl</strong> ได้เลยครับ
             </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="cta-band">
+          <h2>ต้องการนัดสำรวจหน้างาน หรือสอบถามข้อมูลเพิ่มเติม</h2>
+          <p>ติดต่อ Care Home Service &amp; Agent ได้ทันทีที่เบอร์โทรศัพท์หรือ LINE OA ด้านล่าง</p>
+          <div class="cta-actions">
+            <button type="button" class="btn btn-phone" data-copy="087-030-1199">
+              โทรเลย: 087-030-1199
+            </button>
+            <button type="button" class="btn btn-line" data-copy="@750xeovl">
+              คัดลอก LINE OA: @750xeovl
+            </button>
           </div>
         </div>
       </div>
@@ -1157,140 +925,74 @@
 
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-inner">
-        <div>
-          <strong>Care Home Service &amp; Agent</strong> (carehometh.com) — บริการนายหน้าซ่อมบ้าน ต่อเติม ดูแลบ้าน สวน และห้องพัก
-        </div>
-        <div class="footer-links">
-          <a href="#services">บริการของเรา</a>
-          <a href="#area">พื้นที่ให้บริการ</a>
-          <a href="#contact">ติดต่อเรา</a>
-        </div>
-      </div>
+      <p style="margin: 0;">
+        <strong>Care Home Service &amp; Agent</strong> (carehometh.com) • พื้นที่ให้บริการ: ศรีราชา ชลบุรี • โทร 087-030-1199 • LINE @750xeovl
+      </p>
     </div>
   </footer>
 
   <script>
     (function () {
-      // Mobile menu toggle
-      const menuToggle = document.getElementById('menuToggle');
-      const mobileMenu = document.getElementById('mobileMenu');
-      if (menuToggle && mobileMenu) {
+      var menuToggle = document.getElementById('menuToggle');
+      var mobileNav = document.getElementById('mobileNav');
+
+      if (menuToggle && mobileNav) {
         menuToggle.addEventListener('click', function () {
-          const isOpen = mobileMenu.classList.toggle('open');
-          menuToggle.setAttribute('aria-expanded', String(isOpen));
+          var isOpen = mobileNav.classList.toggle('open');
+          menuToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
         });
-        mobileMenu.querySelectorAll('a').forEach(function (link) {
+
+        mobileNav.querySelectorAll('a').forEach(function (link) {
           link.addEventListener('click', function () {
-            mobileMenu.classList.remove('open');
+            mobileNav.classList.remove('open');
             menuToggle.setAttribute('aria-expanded', 'false');
           });
         });
       }
 
-      // Service card CTA pre-selects service in contact form
-      const serviceSelect = document.getElementById('serviceType');
-      const contactSection = document.getElementById('contact');
-      document.querySelectorAll('.service-action').forEach(function (btn) {
+      document.querySelectorAll('[data-copy]').forEach(function (btn) {
+        var labelTarget = btn.querySelector('.phone-label') || btn.querySelector('span') || btn;
+        var originalText = labelTarget.textContent.trim();
         btn.addEventListener('click', function () {
-          const chosen = btn.getAttribute('data-service');
-          if (serviceSelect && chosen) {
-            serviceSelect.value = chosen;
-          }
-          if (contactSection) {
-            contactSection.scrollIntoView({ behavior: 'smooth' });
+          var textToCopy = btn.getAttribute('data-copy');
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(textToCopy).then(function () {
+              showCopied(btn, labelTarget, textToCopy, originalText);
+            }).catch(function () {
+              fallbackCopy(textToCopy, btn, labelTarget, originalText);
+            });
+          } else {
+            fallbackCopy(textToCopy, btn, labelTarget, originalText);
           }
         });
       });
 
-      // FAQ Accordion
+      function fallbackCopy(text, btn, labelTarget, originalText) {
+        var input = document.createElement('input');
+        input.value = text;
+        document.body.appendChild(input);
+        input.select();
+        try {
+          document.execCommand('copy');
+        } catch (e) {}
+        document.body.removeChild(input);
+        showCopied(btn, labelTarget, text, originalText);
+      }
+
+      function showCopied(btn, labelTarget, textToCopy, originalText) {
+        labelTarget.textContent = 'คัดลอก ' + textToCopy + ' แล้ว ✓';
+        btn.classList.add('copied');
+        setTimeout(function () {
+          labelTarget.textContent = originalText;
+          btn.classList.remove('copied');
+        }, 2200);
+      }
+
       document.querySelectorAll('.faq-btn').forEach(function (btn) {
         btn.addEventListener('click', function () {
-          const item = btn.closest('.faq-item');
-          const isOpen = item.classList.toggle('open');
-          btn.setAttribute('aria-expanded', String(isOpen));
-        });
-      });
-
-      // Inquiry form validation & summary generator (client-side static)
-      const form = document.getElementById('inquiryForm');
-      const resultBox = document.getElementById('formResult');
-      const summaryText = document.getElementById('summaryText');
-      const copyBtn = document.getElementById('copySummaryBtn');
-
-      function validateField(fieldId, inputEl) {
-        const wrapper = document.getElementById(fieldId);
-        const valid = inputEl && inputEl.value.trim().length > 0;
-        if (wrapper) {
-          wrapper.classList.toggle('has-error', !valid);
-        }
-        return valid;
-      }
-
-      if (form) {
-        form.addEventListener('submit', function (e) {
-          e.preventDefault();
-          const nameInput = document.getElementById('customerName');
-          const phoneInput = document.getElementById('customerPhone');
-          const serviceInput = document.getElementById('serviceType');
-          const areaInput = document.getElementById('serviceArea');
-          const detailsInput = document.getElementById('jobDetails');
-
-          const okName = validateField('fieldName', nameInput);
-          const okPhone = validateField('fieldPhone', phoneInput);
-          const okService = validateField('fieldService', serviceInput);
-          const okArea = validateField('fieldArea', areaInput);
-
-          if (!okName || !okPhone || !okService || !okArea) {
-            return;
-          }
-
-          const lines = [
-            'แจ้งความต้องการใช้บริการ (carehometh.com)',
-            '• ชื่อผู้ติดต่อ: ' + nameInput.value.trim(),
-            '• เบอร์โทร: ' + phoneInput.value.trim(),
-            '• บริการที่สนใจ: ' + serviceInput.value.trim(),
-            '• พื้นที่หน้างาน: ' + areaInput.value.trim(),
-            '• รายละเอียดเพิ่มเติม: ' + (detailsInput.value.trim() || '-')
-          ];
-
-          summaryText.textContent = lines.join('\n');
-          resultBox.classList.add('visible');
-          copyBtn.textContent = 'คัดลอกข้อความ';
-        });
-      }
-
-      if (copyBtn && summaryText) {
-        copyBtn.addEventListener('click', function () {
-          const text = summaryText.textContent;
-          if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(text).then(function () {
-              copyBtn.textContent = 'คัดลอกแล้ว ✓';
-            }).catch(function () {
-              copyBtn.textContent = 'กรุณาคลุมดำเพื่อคัดลอก';
-            });
-          } else {
-            copyBtn.textContent = 'กรุณาคลุมดำเพื่อคัดลอก';
-          }
-        });
-      }
-
-      // Copy LINE OA ID buttons
-      document.querySelectorAll('[data-copy-line]').forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          const lineId = btn.getAttribute('data-copy-line');
-          if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(lineId).then(function () {
-              btn.textContent = 'คัดลอก ' + lineId + ' แล้ว ✓';
-              setTimeout(function () {
-                btn.textContent = 'คัดลอก ID เพิ่มเพื่อน';
-              }, 2500);
-            }).catch(function () {
-              btn.textContent = 'ID: ' + lineId;
-            });
-          } else {
-            btn.textContent = 'ID: ' + lineId;
-          }
+          var item = btn.closest('.faq-item');
+          var isOpen = item.classList.toggle('open');
+          btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
         });
       });
     })();
