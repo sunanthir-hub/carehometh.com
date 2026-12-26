@@ -134,6 +134,40 @@
       gap: 10px;
     }
 
+    .lang-switch {
+      display: inline-flex;
+      align-items: center;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--bg);
+      padding: 3px;
+      gap: 2px;
+    }
+
+    .lang-btn {
+      font: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      padding: 6px 10px;
+      border: none;
+      border-radius: 7px;
+      background: transparent;
+      color: var(--muted);
+      cursor: pointer;
+      min-height: 36px;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--brand);
+      color: #ffffff;
+    }
+
+    .lang-btn:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
     .menu-toggle {
       display: inline-flex;
       align-items: center;
@@ -686,14 +720,18 @@
         </a>
 
         <nav class="nav-links" aria-label="เมนูหลัก">
-          <a href="#services">บริการของเรา</a>
-          <a href="#why-us">ทำไมต้องเลือกเรา</a>
-          <a href="#area">พื้นที่ให้บริการ</a>
-          <a href="#faq">คำถามที่พบบ่อย</a>
+          <a href="#services" data-i18n="nav_services">บริการของเรา</a>
+          <a href="#why-us" data-i18n="nav_why">ทำไมต้องเลือกเรา</a>
+          <a href="#area" data-i18n="nav_area">พื้นที่ให้บริการ</a>
+          <a href="#faq" data-i18n="nav_faq">คำถามที่พบบ่อย</a>
         </nav>
 
         <div class="header-actions">
-          <a href="#contact" class="btn btn-accent">นัดสำรวจหน้างาน</a>
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <button type="button" class="lang-btn active" data-lang="th" aria-pressed="true">TH</button>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+          <a href="#contact" class="btn btn-accent" data-i18n="nav_cta">นัดสำรวจหน้างาน</a>
           <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-label="เปิดเมนู">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
               <line x1="3" y1="6" x2="21" y2="6"></line>
@@ -705,10 +743,10 @@
       </div>
 
       <nav class="mobile-nav" id="mobileNav" aria-label="เมนูมือถือ">
-        <a href="#services">บริการของเรา</a>
-        <a href="#why-us">ทำไมต้องเลือกเรา</a>
-        <a href="#area">พื้นที่ให้บริการ</a>
-        <a href="#faq">คำถามที่พบบ่อย</a>
+        <a href="#services" data-i18n="nav_services">บริการของเรา</a>
+        <a href="#why-us" data-i18n="nav_why">ทำไมต้องเลือกเรา</a>
+        <a href="#area" data-i18n="nav_area">พื้นที่ให้บริการ</a>
+        <a href="#faq" data-i18n="nav_faq">คำถามที่พบบ่อย</a>
       </nav>
     </div>
   </header>
@@ -718,9 +756,9 @@
       <div class="container">
         <div class="hero-grid">
           <div>
-            <span class="hero-badge">บริการดูแลบ้านครบวงจร • ศรีราชา และพื้นที่ใกล้เคียง</span>
-            <h1>ดูแล ซ่อมแซม รีโนเวท และบริหารบ้านเช่า ครบจบในที่เดียว</h1>
-            <p class="hero-sub">
+            <span class="hero-badge" data-i18n="hero_badge">บริการดูแลบ้านครบวงจร • ศรีราชา และพื้นที่ใกล้เคียง</span>
+            <h1 data-i18n="hero_title">ดูแล ซ่อมแซม รีโนเวท และบริหารบ้านเช่า ครบจบในที่เดียว</h1>
+            <p class="hero-sub" data-i18n="hero_sub">
               Care Home Service &amp; Agent พร้อมให้บริการงานซ่อมบ้าน ต่อเติม ทำความสะอาด จัดสวน และจัดหาห้องเช่าในพื้นที่ศรีราชา ติดต่อง่าย ประเมินหน้างานชัดเจน
             </p>
             <div style="display: flex; flex-wrap: wrap; gap: 12px;">
@@ -728,16 +766,16 @@
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
                 </svg>
-                <span>โทร 087-030-1199</span>
+                <span data-i18n="hero_call_btn">โทร 087-030-1199</span>
               </button>
-              <a href="#services" class="btn btn-accent">ดูบริการทั้งหมด</a>
+              <a href="#services" class="btn btn-accent" data-i18n="hero_services_btn">ดูบริการทั้งหมด</a>
             </div>
           </div>
 
           <div class="hero-contact-card">
-            <h2 class="hero-contact-title">ช่องทางติดต่อด่วน (ศรีราชา)</h2>
+            <h2 class="hero-contact-title" data-i18n="card_title">ช่องทางติดต่อด่วน (ศรีราชา)</h2>
             <button type="button" class="phone-highlight" aria-label="คัดลอกเบอร์โทร 087-030-1199" data-copy="087-030-1199">
-              <span class="phone-label">กดเพื่อคัดลอกเบอร์โทร</span>
+              <span class="phone-label" data-i18n="card_phone_label">กดเพื่อคัดลอกเบอร์โทร</span>
               <span class="phone-number">087-030-1199</span>
             </button>
 
@@ -746,10 +784,10 @@
                 <span class="line-label">LINE Official Account</span>
                 <span class="line-id">@750xeovl</span>
               </div>
-              <button type="button" class="btn-copy-line" data-copy="@750xeovl">คัดลอก LINE ID</button>
+              <button type="button" class="btn-copy-line" data-copy="@750xeovl" data-i18n="card_copy_line">คัดลอก LINE ID</button>
             </div>
 
-            <a href="#contact" class="btn btn-outline" style="width: 100%;">นัดหมายสำรวจหน้างาน</a>
+            <a href="#contact" class="btn btn-outline" style="width: 100%;" data-i18n="card_survey_btn">นัดหมายสำรวจหน้างาน</a>
           </div>
         </div>
       </div>
@@ -758,39 +796,39 @@
     <section id="services" class="section">
       <div class="container">
         <div class="section-header">
-          <h2>บริการของเรา</h2>
-          <p>ครอบคลุมทุกเรื่องบ้านและที่พักอาศัยในพื้นที่ศรีราชา</p>
+          <h2 data-i18n="services_title">บริการของเรา</h2>
+          <p data-i18n="services_sub">ครอบคลุมทุกเรื่องบ้านและที่พักอาศัยในพื้นที่ศรีราชา</p>
         </div>
 
         <div class="cards-grid">
           <article class="card">
             <div class="service-icon" aria-hidden="true">🔧</div>
-            <h3>งานซ่อมแซมทั่วไป</h3>
-            <p>แก้ไขปัญหาน้ำรั่วซึม หลังคารั่ว งานประปา งานไฟฟ้า ทาสี และงานซ่อมบำรุงจุดต่างๆ ภายในบ้าน</p>
+            <h3 data-i18n="svc1_title">งานซ่อมแซมทั่วไป</h3>
+            <p data-i18n="svc1_desc">แก้ไขปัญหาน้ำรั่วซึม หลังคารั่ว งานประปา งานไฟฟ้า ทาสี และงานซ่อมบำรุงจุดต่างๆ ภายในบ้าน</p>
           </article>
 
           <article class="card">
             <div class="service-icon" aria-hidden="true">🏠</div>
-            <h3>งานต่อเติมและรีโนเวท</h3>
-            <p>ปรับปรุงบ้านเก่าให้เหมือนใหม่ ต่อเติมครัว หลังคาโรงรถ ห้องน้ำ และงานปรับปรุงพื้นที่ใช้สอย</p>
+            <h3 data-i18n="svc2_title">งานต่อเติมและรีโนเวท</h3>
+            <p data-i18n="svc2_desc">ปรับปรุงบ้านเก่าให้เหมือนใหม่ ต่อเติมครัว หลังคาโรงรถ ห้องน้ำ และงานปรับปรุงพื้นที่ใช้สอย</p>
           </article>
 
           <article class="card">
             <div class="service-icon" aria-hidden="true">✨</div>
-            <h3>บริการทำความสะอาด</h3>
-            <p>ทำความสะอาดบ้าน คอนโด และอาคาร ทั้งแบบ Big Cleaning ก่อนเข้าอยู่ หรือหลังงานซ่อมแซม</p>
+            <h3 data-i18n="svc3_title">บริการทำความสะอาด</h3>
+            <p data-i18n="svc3_desc">ทำความสะอาดบ้าน คอนโด และอาคาร ทั้งแบบ Big Cleaning ก่อนเข้าอยู่ หรือหลังงานซ่อมแซม</p>
           </article>
 
           <article class="card">
             <div class="service-icon" aria-hidden="true">🌿</div>
-            <h3>ดูแลสวนและตัดหญ้า</h3>
-            <p>ตัดหญ้า ตัดแต่งกิ่งไม้ เคลียร์พื้นที่รกร้าง และดูแลความเรียบร้อยบริเวณรอบตัวบ้าน</p>
+            <h3 data-i18n="svc4_title">ดูแลสวนและตัดหญ้า</h3>
+            <p data-i18n="svc4_desc">ตัดหญ้า ตัดแต่งกิ่งไม้ เคลียร์พื้นที่รกร้าง และดูแลความเรียบร้อยบริเวณรอบตัวบ้าน</p>
           </article>
 
           <article class="card">
             <div class="service-icon" aria-hidden="true">🔑</div>
-            <h3>ห้องเช่าและบริการ Agent</h3>
-            <p>บริการจัดหาห้องเช่า บ้านเช่า และช่วยดูแลบำรุงรักษาทรัพย์สินสำหรับเจ้าของบ้านในศรีราชา</p>
+            <h3 data-i18n="svc5_title">ห้องเช่าและบริการ Agent</h3>
+            <p data-i18n="svc5_desc">บริการจัดหาห้องเช่า บ้านเช่า และช่วยดูแลบำรุงรักษาทรัพย์สินสำหรับเจ้าของบ้านในศรีราชา</p>
           </article>
         </div>
       </div>
@@ -799,33 +837,33 @@
     <section id="why-us" class="section section-alt">
       <div class="container">
         <div class="section-header">
-          <h2>ทำไมต้องเลือก Care Home Service &amp; Agent</h2>
-          <p>เน้นความชัดเจน คุยง่าย และดูแลงานในพื้นที่ศรีราชาโดยตรง</p>
+          <h2 data-i18n="why_title">ทำไมต้องเลือก Care Home Service &amp; Agent</h2>
+          <p data-i18n="why_sub">เน้นความชัดเจน คุยง่าย และดูแลงานในพื้นที่ศรีราชาโดยตรง</p>
         </div>
 
         <div class="why-grid">
           <div class="why-item">
             <span class="why-num">01</span>
-            <h3>บริการในพื้นที่ศรีราชา</h3>
-            <p>ทีมงานอยู่ในพื้นที่ เข้าสำรวจหน้างานและประสานงานได้สะดวก รวดเร็ว</p>
+            <h3 data-i18n="why1_title">บริการในพื้นที่ศรีราชา</h3>
+            <p data-i18n="why1_desc">ทีมงานอยู่ในพื้นที่ เข้าสำรวจหน้างานและประสานงานได้สะดวก รวดเร็ว</p>
           </div>
 
           <div class="why-item">
             <span class="why-num">02</span>
-            <h3>ประเมินหน้างานชัดเจน</h3>
-            <p>แจ้งขอบเขตงานและค่าใช้จ่ายให้ทราบก่อนตัดสินใจเริ่มงานทุกครั้ง</p>
+            <h3 data-i18n="why2_title">ประเมินหน้างานชัดเจน</h3>
+            <p data-i18n="why2_desc">แจ้งขอบเขตงานและค่าใช้จ่ายให้ทราบก่อนตัดสินใจเริ่มงานทุกครั้ง</p>
           </div>
 
           <div class="why-item">
             <span class="why-num">03</span>
-            <h3>ครบทั้งงานซ่อมและดูแล</h3>
-            <p>ตั้งแต่งานซ่อมเล็กน้อย งานรีโนเวท ไปจนถึงทำความสะอาดและดูแลสวน</p>
+            <h3 data-i18n="why3_title">ครบทั้งงานซ่อมและดูแล</h3>
+            <p data-i18n="why3_desc">ตั้งแต่งานซ่อมเล็กน้อย งานรีโนเวท ไปจนถึงทำความสะอาดและดูแลสวน</p>
           </div>
 
           <div class="why-item">
             <span class="why-num">04</span>
-            <h3>ติดต่อสะดวกหลายช่องทาง</h3>
-            <p>โทรพูดคุยรายละเอียดได้ทันที หรือส่งรูปถ่ายปัญหาทาง LINE @750xeovl</p>
+            <h3 data-i18n="why4_title">ติดต่อสะดวกหลายช่องทาง</h3>
+            <p data-i18n="why4_desc">โทรพูดคุยรายละเอียดได้ทันที หรือส่งรูปถ่ายปัญหาทาง LINE @750xeovl</p>
           </div>
         </div>
       </div>
@@ -834,29 +872,29 @@
     <section id="area" class="section">
       <div class="container">
         <div class="section-header">
-          <h2>พื้นที่ให้บริการ</h2>
-          <p>ให้บริการหลักในอำเภอศรีราชา จังหวัดชลบุรี และโซนใกล้เคียง</p>
+          <h2 data-i18n="area_title">พื้นที่ให้บริการ</h2>
+          <p data-i18n="area_sub">ให้บริการหลักในอำเภอศรีราชา จังหวัดชลบุรี และโซนใกล้เคียง</p>
         </div>
 
         <div class="area-card">
           <div>
-            <h3 style="margin: 0 0 10px; font-size: 22px; color: var(--brand);">ครอบคลุมโซนศรีราชาและพื้นที่โดยรอบ</h3>
-            <p style="margin: 0; color: var(--muted);">
+            <h3 style="margin: 0 0 10px; font-size: 22px; color: var(--brand);" data-i18n="area_heading">ครอบคลุมโซนศรีราชาและพื้นที่โดยรอบ</h3>
+            <p style="margin: 0; color: var(--muted);" data-i18n="area_desc">
               หากคุณมีบ้าน คอนโด หรือห้องเช่าในโซนด้านล่าง สามารถโทรสอบถามหรือส่งตำแหน่งที่ตั้ง (Location) ทาง LINE เพื่อนัดหมายเข้าดูหน้างานได้ครับ
             </p>
             <div class="area-tags">
-              <span class="area-tag">ตัวเมืองศรีราชา</span>
-              <span class="area-tag">บางพระ</span>
-              <span class="area-tag">อ่าวอุดม</span>
-              <span class="area-tag">แหลมฉบัง</span>
-              <span class="area-tag">หนองขาม</span>
-              <span class="area-tag">บ่อวิน</span>
+              <span class="area-tag" data-i18n="area_tag1">ตัวเมืองศรีราชา</span>
+              <span class="area-tag" data-i18n="area_tag2">บางพระ</span>
+              <span class="area-tag" data-i18n="area_tag3">อ่าวอุดม</span>
+              <span class="area-tag" data-i18n="area_tag4">แหลมฉบัง</span>
+              <span class="area-tag" data-i18n="area_tag5">หนองขาม</span>
+              <span class="area-tag" data-i18n="area_tag6">บ่อวิน</span>
             </div>
           </div>
 
           <div class="map-note-box">
-            <h3>📍 ตำแหน่งที่ตั้งออฟฟิศบน Google Maps</h3>
-            <p style="margin-bottom: 16px;">
+            <h3 data-i18n="map_title">📍 ตำแหน่งที่ตั้งออฟฟิศบน Google Maps</h3>
+            <p style="margin-bottom: 16px;" data-i18n="map_desc">
               ศูนย์บริการพื้นที่ศรีราชา ชลบุรี (สามารถดูแผนที่ออฟฟิศหรือส่งโลเคชั่นหน้างานผ่านทาง LINE OA <strong>@750xeovl</strong> ได้ทันที)
             </p>
             <a href="https://maps.app.goo.gl/3JTH8MpPFCZBkAqf8" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%;">
@@ -864,7 +902,7 @@
                 <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
                 <circle cx="12" cy="10" r="3"></circle>
               </svg>
-              <span>เปิดแผนที่ออฟฟิศบน Google Maps</span>
+              <span data-i18n="map_btn">เปิดแผนที่ออฟฟิศบน Google Maps</span>
             </a>
           </div>
         </div>
@@ -874,37 +912,37 @@
     <section id="faq" class="section section-alt">
       <div class="container">
         <div class="section-header">
-          <h2>คำถามที่พบบ่อย</h2>
-          <p>ข้อมูลเบื้องต้นก่อนนัดหมายประเมินหน้างาน</p>
+          <h2 data-i18n="faq_title">คำถามที่พบบ่อย</h2>
+          <p data-i18n="faq_sub">ข้อมูลเบื้องต้นก่อนนัดหมายประเมินหน้างาน</p>
         </div>
 
         <div class="faq-list">
           <div class="faq-item">
             <button type="button" class="faq-btn" aria-expanded="false">
-              <span>สามารถส่งรูปถ่ายปัญหาเพื่อสอบถามราคาเบื้องต้นทาง LINE ได้ไหม?</span>
+              <span data-i18n="faq1_q">สามารถส่งรูปถ่ายปัญหาเพื่อสอบถามราคาเบื้องต้นทาง LINE ได้ไหม?</span>
               <span class="faq-icon" aria-hidden="true">+</span>
             </button>
-            <div class="faq-panel">
+            <div class="faq-panel" data-i18n="faq1_a">
               ได้ครับ สามารถแอด LINE OA ที่ไอดี <strong>@750xeovl</strong> แล้วส่งรูปภาพหรือคลิปวิดีโอจุดที่ต้องการซ่อมแซม พร้อมแจ้งพิกัดคร่าวๆ เพื่อให้ทีมงานประเมินเบื้องต้นก่อนได้ครับ
             </div>
           </div>
 
           <div class="faq-item">
             <button type="button" class="faq-btn" aria-expanded="false">
-              <span>รับงานซ่อมจุดเล็กๆ เช่น เปลี่ยนก๊อกน้ำ ซ่อมท่อ หรือตัดหญ้าอย่างเดียวไหม?</span>
+              <span data-i18n="faq2_q">รับงานซ่อมจุดเล็กๆ เช่น เปลี่ยนก๊อกน้ำ ซ่อมท่อ หรือตัดหญ้าอย่างเดียวไหม?</span>
               <span class="faq-icon" aria-hidden="true">+</span>
             </button>
-            <div class="faq-panel">
+            <div class="faq-panel" data-i18n="faq2_a">
               รับครับ เราให้บริการตั้งแต่งานซ่อมบำรุงขนาดเล็ก งานทำความสะอาด ตัดหญ้า ไปจนถึงงานต่อเติมและรีโนเวทบ้านทั้งหลังในพื้นที่ศรีราชา
             </div>
           </div>
 
           <div class="faq-item">
             <button type="button" class="faq-btn" aria-expanded="false">
-              <span>หากต้องการฝากดูแลบ้านเช่าหรือหาห้องเช่าในศรีราชา ติดต่ออย่างไร?</span>
+              <span data-i18n="faq3_q">หากต้องการฝากดูแลบ้านเช่าหรือหาห้องเช่าในศรีราชา ติดต่ออย่างไร?</span>
               <span class="faq-icon" aria-hidden="true">+</span>
             </button>
-            <div class="faq-panel">
+            <div class="faq-panel" data-i18n="faq3_a">
               สามารถโทรเข้ามาพูดคุยรายละเอียดโดยตรงได้ที่เบอร์ <strong>087-030-1199</strong> หรือทัก LINE <strong>@750xeovl</strong> ได้เลยครับ
             </div>
           </div>
@@ -915,13 +953,13 @@
     <section id="contact" class="section">
       <div class="container">
         <div class="cta-band">
-          <h2>ต้องการนัดสำรวจหน้างาน หรือสอบถามข้อมูลเพิ่มเติม</h2>
-          <p>ติดต่อ Care Home Service &amp; Agent ได้ทันทีที่เบอร์โทรศัพท์หรือ LINE OA ด้านล่าง</p>
+          <h2 data-i18n="cta_title">ต้องการนัดสำรวจหน้างาน หรือสอบถามข้อมูลเพิ่มเติม</h2>
+          <p data-i18n="cta_sub">ติดต่อ Care Home Service &amp; Agent ได้ทันทีที่เบอร์โทรศัพท์หรือ LINE OA ด้านล่าง</p>
           <div class="cta-actions">
-            <button type="button" class="btn btn-phone" data-copy="087-030-1199">
+            <button type="button" class="btn btn-phone" data-copy="087-030-1199" data-i18n="cta_call_btn">
               โทรเลย: 087-030-1199
             </button>
-            <button type="button" class="btn btn-line" data-copy="@750xeovl">
+            <button type="button" class="btn btn-line" data-copy="@750xeovl" data-i18n="cta_line_btn">
               คัดลอก LINE OA: @750xeovl
             </button>
           </div>
@@ -932,7 +970,7 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p style="margin: 0;">
+      <p style="margin: 0;" data-i18n="footer_text">
         <strong>Care Home Service &amp; Agent</strong> (carehometh.com) • พื้นที่ให้บริการ: ศรีราชา ชลบุรี • โทร 087-030-1199 • LINE @750xeovl
       </p>
     </div>
@@ -940,6 +978,162 @@
 
   <script>
     (function () {
+      var currentLang = 'th';
+      var translations = {
+        th: {
+          nav_services: 'บริการของเรา',
+          nav_why: 'ทำไมต้องเลือกเรา',
+          nav_area: 'พื้นที่ให้บริการ',
+          nav_faq: 'คำถามที่พบบ่อย',
+          nav_cta: 'นัดสำรวจหน้างาน',
+          hero_badge: 'บริการดูแลบ้านครบวงจร • ศรีราชา และพื้นที่ใกล้เคียง',
+          hero_title: 'ดูแล ซ่อมแซม รีโนเวท และบริหารบ้านเช่า ครบจบในที่เดียว',
+          hero_sub: 'Care Home Service &amp; Agent พร้อมให้บริการงานซ่อมบ้าน ต่อเติม ทำความสะอาด จัดสวน และจัดหาห้องเช่าในพื้นที่ศรีราชา ติดต่อง่าย ประเมินหน้างานชัดเจน',
+          hero_call_btn: 'โทร 087-030-1199',
+          hero_services_btn: 'ดูบริการทั้งหมด',
+          card_title: 'ช่องทางติดต่อด่วน (ศรีราชา)',
+          card_phone_label: 'กดเพื่อคัดลอกเบอร์โทร',
+          card_copy_line: 'คัดลอก LINE ID',
+          card_survey_btn: 'นัดหมายสำรวจหน้างาน',
+          services_title: 'บริการของเรา',
+          services_sub: 'ครอบคลุมทุกเรื่องบ้านและที่พักอาศัยในพื้นที่ศรีราชา',
+          svc1_title: 'งานซ่อมแซมทั่วไป',
+          svc1_desc: 'แก้ไขปัญหาน้ำรั่วซึม หลังคารั่ว งานประปา งานไฟฟ้า ทาสี และงานซ่อมบำรุงจุดต่างๆ ภายในบ้าน',
+          svc2_title: 'งานต่อเติมและรีโนเวท',
+          svc2_desc: 'ปรับปรุงบ้านเก่าให้เหมือนใหม่ ต่อเติมครัว หลังคาโรงรถ ห้องน้ำ และงานปรับปรุงพื้นที่ใช้สอย',
+          svc3_title: 'บริการทำความสะอาด',
+          svc3_desc: 'ทำความสะอาดบ้าน คอนโด และอาคาร ทั้งแบบ Big Cleaning ก่อนเข้าอยู่ หรือหลังงานซ่อมแซม',
+          svc4_title: 'ดูแลสวนและตัดหญ้า',
+          svc4_desc: 'ตัดหญ้า ตัดแต่งกิ่งไม้ เคลียร์พื้นที่รกร้าง และดูแลความเรียบร้อยบริเวณรอบตัวบ้าน',
+          svc5_title: 'ห้องเช่าและบริการ Agent',
+          svc5_desc: 'บริการจัดหาห้องเช่า บ้านเช่า และช่วยดูแลบำรุงรักษาทรัพย์สินสำหรับเจ้าของบ้านในศรีราชา',
+          why_title: 'ทำไมต้องเลือก Care Home Service &amp; Agent',
+          why_sub: 'เน้นความชัดเจน คุยง่าย และดูแลงานในพื้นที่ศรีราชาโดยตรง',
+          why1_title: 'บริการในพื้นที่ศรีราชา',
+          why1_desc: 'ทีมงานอยู่ในพื้นที่ เข้าสำรวจหน้างานและประสานงานได้สะดวก รวดเร็ว',
+          why2_title: 'ประเมินหน้างานชัดเจน',
+          why2_desc: 'แจ้งขอบเขตงานและค่าใช้จ่ายให้ทราบก่อนตัดสินใจเริ่มงานทุกครั้ง',
+          why3_title: 'ครบทั้งงานซ่อมและดูแล',
+          why3_desc: 'ตั้งแต่งานซ่อมเล็กน้อย งานรีโนเวท ไปจนถึงทำความสะอาดและดูแลสวน',
+          why4_title: 'ติดต่อสะดวกหลายช่องทาง',
+          why4_desc: 'โทรพูดคุยรายละเอียดได้ทันที หรือส่งรูปถ่ายปัญหาทาง LINE @750xeovl',
+          area_title: 'พื้นที่ให้บริการ',
+          area_sub: 'ให้บริการหลักในอำเภอศรีราชา จังหวัดชลบุรี และโซนใกล้เคียง',
+          area_heading: 'ครอบคลุมโซนศรีราชาและพื้นที่โดยรอบ',
+          area_desc: 'หากคุณมีบ้าน คอนโด หรือห้องเช่าในโซนด้านล่าง สามารถโทรสอบถามหรือส่งตำแหน่งที่ตั้ง (Location) ทาง LINE เพื่อนัดหมายเข้าดูหน้างานได้ครับ',
+          area_tag1: 'ตัวเมืองศรีราชา',
+          area_tag2: 'บางพระ',
+          area_tag3: 'อ่าวอุดม',
+          area_tag4: 'แหลมฉบัง',
+          area_tag5: 'หนองขาม',
+          area_tag6: 'บ่อวิน',
+          map_title: '📍 ตำแหน่งที่ตั้งออฟฟิศบน Google Maps',
+          map_desc: 'ศูนย์บริการพื้นที่ศรีราชา ชลบุรี (สามารถดูแผนที่ออฟฟิศหรือส่งโลเคชั่นหน้างานผ่านทาง LINE OA <strong>@750xeovl</strong> ได้ทันที)',
+          map_btn: 'เปิดแผนที่ออฟฟิศบน Google Maps',
+          faq_title: 'คำถามที่พบบ่อย',
+          faq_sub: 'ข้อมูลเบื้องต้นก่อนนัดหมายประเมินหน้างาน',
+          faq1_q: 'สามารถส่งรูปถ่ายปัญหาเพื่อสอบถามราคาเบื้องต้นทาง LINE ได้ไหม?',
+          faq1_a: 'ได้ครับ สามารถแอด LINE OA ที่ไอดี <strong>@750xeovl</strong> แล้วส่งรูปภาพหรือคลิปวิดีโอจุดที่ต้องการซ่อมแซม พร้อมแจ้งพิกัดคร่าวๆ เพื่อให้ทีมงานประเมินเบื้องต้นก่อนได้ครับ',
+          faq2_q: 'รับงานซ่อมจุดเล็กๆ เช่น เปลี่ยนก๊อกน้ำ ซ่อมท่อ หรือตัดหญ้าอย่างเดียวไหม?',
+          faq2_a: 'รับครับ เราให้บริการตั้งแต่งานซ่อมบำรุงขนาดเล็ก งานทำความสะอาด ตัดหญ้า ไปจนถึงงานต่อเติมและรีโนเวทบ้านทั้งหลังในพื้นที่ศรีราชา',
+          faq3_q: 'หากต้องการฝากดูแลบ้านเช่าหรือหาห้องเช่าในศรีราชา ติดต่ออย่างไร?',
+          faq3_a: 'สามารถโทรเข้ามาพูดคุยรายละเอียดโดยตรงได้ที่เบอร์ <strong>087-030-1199</strong> หรือทัก LINE <strong>@750xeovl</strong> ได้เลยครับ',
+          cta_title: 'ต้องการนัดสำรวจหน้างาน หรือสอบถามข้อมูลเพิ่มเติม',
+          cta_sub: 'ติดต่อ Care Home Service &amp; Agent ได้ทันทีที่เบอร์โทรศัพท์หรือ LINE OA ด้านล่าง',
+          cta_call_btn: 'โทรเลย: 087-030-1199',
+          cta_line_btn: 'คัดลอก LINE OA: @750xeovl',
+          footer_text: '<strong>Care Home Service &amp; Agent</strong> (carehometh.com) • พื้นที่ให้บริการ: ศรีราชา ชลบุรี • โทร 087-030-1199 • LINE @750xeovl'
+        },
+        en: {
+          nav_services: 'Services',
+          nav_why: 'Why Choose Us',
+          nav_area: 'Service Area',
+          nav_faq: 'FAQ',
+          nav_cta: 'Book Site Visit',
+          hero_badge: 'Complete Home Care • Si Racha & Nearby Areas',
+          hero_title: 'Home Care, Repair, Renovation & Rental Agent — All in One Place',
+          hero_sub: 'Care Home Service &amp; Agent offers home repairs, extensions, deep cleaning, gardening, and room rentals in Si Racha. Easy to reach with clear on-site estimates.',
+          hero_call_btn: 'Call 087-030-1199',
+          hero_services_btn: 'View All Services',
+          card_title: 'Quick Contact (Si Racha)',
+          card_phone_label: 'Tap to copy phone number',
+          card_copy_line: 'Copy LINE ID',
+          card_survey_btn: 'Schedule Site Survey',
+          services_title: 'Our Services',
+          services_sub: 'Covering every home and residential need in the Si Racha area',
+          svc1_title: 'General Repairs',
+          svc1_desc: 'Fixing water and roof leaks, plumbing, electrical work, painting, and general home maintenance.',
+          svc2_title: 'Extensions & Renovation',
+          svc2_desc: 'Upgrading older homes to look like new, kitchen extensions, carport roofs, bathrooms, and remodeling.',
+          svc3_title: 'Cleaning Services',
+          svc3_desc: 'Deep cleaning for houses, condos, and buildings — move-in Big Cleaning or post-renovation cleanup.',
+          svc4_title: 'Garden Care & Lawn Mowing',
+          svc4_desc: 'Lawn mowing, tree trimming, clearing overgrown areas, and keeping your yard neat and tidy.',
+          svc5_title: 'Room Rentals & Agent Service',
+          svc5_desc: 'Finding rental rooms and houses, plus property maintenance and care for homeowners in Si Racha.',
+          why_title: 'Why Choose Care Home Service &amp; Agent',
+          why_sub: 'Clear communication, easy to talk to, and direct local service in Si Racha',
+          why1_title: 'Local Team in Si Racha',
+          why1_desc: 'Our team is based locally for fast, convenient site visits and coordination.',
+          why2_title: 'Clear On-Site Estimates',
+          why2_desc: 'Scope of work and costs are clearly explained before any work begins.',
+          why3_title: 'Complete Repair & Care',
+          why3_desc: 'From minor fixes and renovations to cleaning and garden maintenance.',
+          why4_title: 'Multiple Contact Channels',
+          why4_desc: 'Call us directly or send photos of the issue via LINE @750xeovl.',
+          area_title: 'Service Area',
+          area_sub: 'Primary service in Si Racha District, Chonburi and nearby zones',
+          area_heading: 'Covering Si Racha Town & Surrounding Areas',
+          area_desc: 'If you have a house, condo, or rental property in the zones below, call us or send your location via LINE to schedule a site survey.',
+          area_tag1: 'Si Racha Town',
+          area_tag2: 'Bang Phra',
+          area_tag3: 'Ao Udom',
+          area_tag4: 'Laem Chabang',
+          area_tag5: 'Nong Kham',
+          area_tag6: 'Bo Win',
+          map_title: '📍 Office Location on Google Maps',
+          map_desc: 'Si Racha, Chonburi service center (view our office map or send your site location via LINE OA <strong>@750xeovl</strong> anytime)',
+          map_btn: 'Open Office Map on Google Maps',
+          faq_title: 'Frequently Asked Questions',
+          faq_sub: 'Basic information before scheduling an on-site estimate',
+          faq1_q: 'Can I send photos via LINE for an initial price estimate?',
+          faq1_a: 'Yes! Add our LINE OA <strong>@750xeovl</strong> and send photos or a short video of the area to be repaired along with your approximate location for an initial estimate.',
+          faq2_q: 'Do you accept small jobs like replacing a faucet, fixing a pipe, or mowing the lawn?',
+          faq2_a: 'Yes, we do. We handle everything from minor maintenance, cleaning, and lawn mowing to full home extensions and renovations in Si Racha.',
+          faq3_q: 'How can I contact you to manage a rental home or find a rental room in Si Racha?',
+          faq3_a: 'You can call us directly at <strong>087-030-1199</strong> or message us on LINE <strong>@750xeovl</strong>.',
+          cta_title: 'Need a Site Survey or More Information?',
+          cta_sub: 'Contact Care Home Service &amp; Agent directly by phone or LINE OA below',
+          cta_call_btn: 'Call Now: 087-030-1199',
+          cta_line_btn: 'Copy LINE OA: @750xeovl',
+          footer_text: '<strong>Care Home Service &amp; Agent</strong> (carehometh.com) • Service Area: Si Racha, Chonburi • Tel 087-030-1199 • LINE @750xeovl'
+        }
+      };
+
+      function setLanguage(lang) {
+        if (!translations[lang]) return;
+        currentLang = lang;
+        document.documentElement.lang = lang;
+        var dict = translations[lang];
+        document.querySelectorAll('[data-i18n]').forEach(function (el) {
+          var key = el.getAttribute('data-i18n');
+          if (dict[key] !== undefined) {
+            el.innerHTML = dict[key];
+          }
+        });
+        document.querySelectorAll('.lang-btn').forEach(function (btn) {
+          var isActive = btn.getAttribute('data-lang') === lang;
+          btn.classList.toggle('active', isActive);
+          btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+        });
+      }
+
+      document.querySelectorAll('.lang-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          setLanguage(btn.getAttribute('data-lang'));
+        });
+      });
+
       var menuToggle = document.getElementById('menuToggle');
       var mobileNav = document.getElementById('mobileNav');
 
@@ -958,23 +1152,23 @@
       }
 
       document.querySelectorAll('[data-copy]').forEach(function (btn) {
-        var labelTarget = btn.querySelector('.phone-label') || btn.querySelector('span') || btn;
-        var originalText = labelTarget.textContent.trim();
         btn.addEventListener('click', function () {
+          var labelTarget = btn.querySelector('.phone-label') || btn.querySelector('span') || btn;
+          var key = labelTarget.getAttribute('data-i18n');
           var textToCopy = btn.getAttribute('data-copy');
           if (navigator.clipboard && navigator.clipboard.writeText) {
             navigator.clipboard.writeText(textToCopy).then(function () {
-              showCopied(btn, labelTarget, textToCopy, originalText);
+              showCopied(btn, labelTarget, textToCopy, key);
             }).catch(function () {
-              fallbackCopy(textToCopy, btn, labelTarget, originalText);
+              fallbackCopy(textToCopy, btn, labelTarget, key);
             });
           } else {
-            fallbackCopy(textToCopy, btn, labelTarget, originalText);
+            fallbackCopy(textToCopy, btn, labelTarget, key);
           }
         });
       });
 
-      function fallbackCopy(text, btn, labelTarget, originalText) {
+      function fallbackCopy(text, btn, labelTarget, key) {
         var input = document.createElement('input');
         input.value = text;
         document.body.appendChild(input);
@@ -983,14 +1177,18 @@
           document.execCommand('copy');
         } catch (e) {}
         document.body.removeChild(input);
-        showCopied(btn, labelTarget, text, originalText);
+        showCopied(btn, labelTarget, text, key);
       }
 
-      function showCopied(btn, labelTarget, textToCopy, originalText) {
-        labelTarget.textContent = 'คัดลอก ' + textToCopy + ' แล้ว ✓';
+      function showCopied(btn, labelTarget, textToCopy, key) {
+        labelTarget.textContent = currentLang === 'en'
+          ? 'Copied ' + textToCopy + ' ✓'
+          : 'คัดลอก ' + textToCopy + ' แล้ว ✓';
         btn.classList.add('copied');
         setTimeout(function () {
-          labelTarget.textContent = originalText;
+          if (key && translations[currentLang][key]) {
+            labelTarget.innerHTML = translations[currentLang][key];
+          }
           btn.classList.remove('copied');
         }, 2200);
       }
