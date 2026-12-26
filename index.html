@@ -21,8 +21,8 @@
       --brand-ink: #ffffff;
       --accent: #d97706;
       --accent-hover: #b45309;
-      --phone-red: #dc2626;
-      --phone-red-hover: #b91c1c;
+      --phone-red: #991b1b;
+      --phone-red-hover: #7f1d1d;
       --line-green: #06c755;
       --line-green-hover: #05a847;
       --radius: 14px;
@@ -333,32 +333,33 @@
       flex-direction: column;
       gap: 6px;
       width: 100%;
-      background: #fef2f2;
-      border: 2px solid #fecaca;
+      background: var(--phone-red);
+      border: 2px solid var(--phone-red-hover);
       border-radius: 12px;
       padding: 16px;
       margin-bottom: 16px;
       text-align: center;
       font: inherit;
       cursor: pointer;
+      opacity: 1 !important;
       transition: background-color 0.18s ease, border-color 0.18s ease;
     }
 
     .phone-highlight:hover {
-      background: #fee2e2;
-      border-color: #fca5a5;
+      background: var(--phone-red-hover);
+      border-color: #450a0a;
     }
 
     .phone-label {
       font-size: 15px;
       font-weight: 700;
-      color: #991b1b;
+      color: #fee2e2;
     }
 
     .phone-number {
       font-size: clamp(30px, 5vw, 40px);
       font-weight: 800;
-      color: var(--phone-red);
+      color: #ffffff;
       letter-spacing: 0.5px;
       line-height: 1.15;
     }
@@ -891,7 +892,7 @@
             <p style="margin-bottom: 16px;" data-i18n="map_desc">
               ศูนย์บริการพื้นที่ศรีราชา ชลบุรี (สามารถดูแผนที่ออฟฟิศหรือส่งโลเคชั่นหน้างานผ่านทาง LINE OA <strong>@750xeovl</strong> ได้ทันที)
             </p>
-            <a href="https://maps.app.goo.gl/3JTH8MpPFCZBkAqf8" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%;">
+            <a rel="noopener" class="btn btn-outline" style="width: 100%;" data-link-removed aria-disabled="true" role="link" title="Link removed: its address didn't come from this conversation.">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
                 <circle cx="12" cy="10" r="3"></circle>
